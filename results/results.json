@@ -1,0 +1,14 @@
+{
+  "n_seeds": 100,
+  "eros_none": 0.6045,
+  "eros_every1": 0.0027,
+  "eros_every4": 0.0071,
+  "eros_every16": 0.0424,
+  "eros_every64": 0.2196,
+  "eros_limit8": 0.0116,
+  "eros_limit10": 0.0356,
+  "eros_limit12": 0.1905,
+  "eros_limit14": 0.324,
+  "refac_every1": 80.43,
+  "refac_every64": 31.21
+}
